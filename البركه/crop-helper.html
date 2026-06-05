@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"/>
+<title>ضبط قطع الصور</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;900&display=swap" rel="stylesheet"/>
+<style>
+  body { font-family: 'Cairo', sans-serif; background: #111; color: white; padding: 20px; }
+  h1 { color: #FFC107; margin-bottom: 8px; }
+  p  { color: rgba(255,255,255,0.6); margin-bottom: 24px; font-size: 0.9rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+  .card { background: #222; border-radius: 16px; overflow: hidden; border: 1.5px solid #333; }
+  .card-img { height: 200px; overflow: hidden; position: relative; }
+  .card-img img { width: 100%; height: 100%; object-fit: cover; }
+  .card-name { padding: 12px 16px; font-weight: 800; font-size: 0.95rem; color: #FFC107; }
+  .card-pos  { padding: 0 16px 12px; font-size: 0.75rem; color: rgba(255,255,255,0.4); }
+  /* نفس classes الموقع */
+  .crop-quarter  { object-position: 80% 18%; }
+  .crop-strips3  { object-position: 80% 48%; }
+  .crop-strips5  { object-position: 78% 44%; }
+  .crop-baraka   { object-position: 78% 78%; }
+  .crop-fatta    { object-position: 18% 38%; }
+  .crop-basmatio { object-position: 18% 70%; }
+  .crop-combo    { object-position: 42% 95%; }
+  .note { background: rgba(213,0,0,0.15); border: 1px solid rgba(213,0,0,0.3); border-radius: 12px; padding: 16px 20px; margin-bottom: 28px; font-size: 0.88rem; line-height: 1.7; }
+</style>
+</head>
+<body>
+<h1>🔧 أداة ضبط قطع الصور</h1>
+<div class="note">
+  📌 <strong>خطوة واحدة:</strong> حط الصورة الإعلانية في <code>images/menu.jpg</code><br/>
+  بعدين افتح الصفحة الرئيسية وهتلاقي كل منتج بيعرض الجزء الصح منها تلقائياً.<br/>
+  لو الـ crop مش صح، عدّل الـ object-position في <code>css/style.css</code>
+</div>
+<div class="grid">
+  <div class="card">
+    <div class="card-img"><img src="images/menu.jpg" class="crop-quarter" alt="ربع فرخة"/></div>
+    <div class="card-name">ربع فرخة بروست</div>
+    <div class="card-pos">crop-quarter → 80% 18%</div>
+  </div>
+  <div class="card">
+    <div class="card-img"><img src="images/menu.jpg" class="crop-strips3" alt="ستربس 3"/></div>
+    <div class="card-name">وجبة ستربس (3 قطع)</div>
+    <div class="card-pos">crop-strips3 → 80% 48%</div>
+  </div>
+  <div class="card">
+    <div class="card-img"><img src="images/menu.jpg" class="crop-strips5" alt="ستربس 5"/></div>
+    <div class="card-name">وجبة ستربس (5 قطع)</div>
+    <div class="card-pos">crop-strips5 → 78% 44%</div>
+  </div>
+  <div class="card">
+    <div class="card-img"><img src="images/menu.jpg" class="crop-baraka" alt="وجبة البركة"/></div>
+    <div class="card-name">وجبة البركة</div>
+    <div class="card-pos">crop-baraka → 78% 78%</div>
+  </div>
+  <div class="card">
+    <div class="card-img"><img src="images/menu.jpg" class="crop-fatta" alt="فتة"/></div>
+    <div class="card-name">فتة</div>
+    <div class="card-pos">crop-fatta → 18% 38%</div>
+  </div>
+  <div class="card">
+    <div class="card-img"><img src="images/menu.jpg" class="crop-basmatio" alt="بسمتيو"/></div>
+    <div class="card-name">بسمتيو</div>
+    <div class="card-pos">crop-basmatio → 18% 70%</div>
+  </div>
+  <div class="card">
+    <div class="card-img"><img src="images/menu.jpg" class="crop-combo" alt="كومبو"/></div>
+    <div class="card-name">كومبو</div>
+    <div class="card-pos">crop-combo → 42% 95%</div>
+  </div>
+</div>
+</body>
+</html>

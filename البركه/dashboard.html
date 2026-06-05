@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة التحكم — البركة Fried Chicken</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+
+  <!-- LOGIN GATE -->
+  <div class="login-gate" id="loginGate">
+    <div class="login-box">
+      <div class="lb-logo">
+        <span class="lb-ar">البركة</span>
+        <span class="lb-en">Admin Dashboard</span>
+      </div>
+      <h2>تسجيل الدخول</h2>
+      <p>لوحة التحكم مخصصة للمالك فقط</p>
+      <form id="loginForm" novalidate>
+        <div class="lfg">
+          <label>كلمة المرور</label>
+          <input type="password" id="loginPass" placeholder="أدخل كلمة المرور" required />
+        </div>
+        <div class="login-err" id="loginErr"></div>
+        <button type="submit" class="btn-login">دخول</button>
+      </form>
+      <a href="index.html" class="lb-back">← العودة للموقع</a>
+    </div>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div class="dashboard" id="dashboard" style="display:none">
+
+    <!-- Sidebar -->
+    <aside class="dash-sidebar" id="dashSidebar">
+      <div class="dsb-logo">
+        <div class="dsb-badge">
+          <span>البركة</span>
+          <small>Admin</small>
+        </div>
+      </div>
+      <nav class="dsb-nav">
+        <button class="dsb-link active" data-tab="orders">📋 الطلبات</button>
+        <button class="dsb-link" data-tab="products">🍗 المنتجات</button>
+        <button class="dsb-link" data-tab="add-product">➕ إضافة منتج</button>
+        <button class="dsb-link" data-tab="settings">⚙️ الإعدادات</button>
+      </nav>
+      <div class="dsb-footer">
+        <a href="index.html" class="dsb-site-link">🌐 الموقع</a>
+        <button class="dsb-logout" id="logoutBtn">تسجيل الخروج</button>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="dash-main" id="dashMain">
+
+      <!-- Top Bar -->
+      <div class="dash-topbar">
+        <div class="dtb-right">
+          <button class="sidebar-toggle" id="sidebarToggle" aria-label="القائمة">☰</button>
+          <h1 class="dtb-title" id="pageTitle">الطلبات</h1>
+        </div>
+        <div class="dtb-left">
+          <div class="dtb-time" id="dtbTime"></div>
+          <div class="dtb-user">👑 المالك</div>
+        </div>
+      </div>
+
+      <!-- ORDERS TAB -->
+      <div class="tab-content active" id="tab-orders">
+        <div class="stats-row">
+          <div class="stat-card">
+            <span class="stat-ico">📋</span>
+            <div class="stat-info">
+              <span class="stat-num" id="statTotal">0</span>
+              <span class="stat-lbl">إجمالي الطلبات</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <span class="stat-ico">⏳</span>
+            <div class="stat-info">
+              <span class="stat-num" id="statPending">0</span>
+              <span class="stat-lbl">قيد التنفيذ</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <span class="stat-ico">✅</span>
+            <div class="stat-info">
+              <span class="stat-num" id="statDone">0</span>
+              <span class="stat-lbl">مكتملة</span>
+            </div>
+          </div>
+          <div class="stat-card stat-gold">
+            <span class="stat-ico">💰</span>
+            <div class="stat-info">
+              <span class="stat-num" id="statRevenue">0</span>
+              <span class="stat-lbl">إجمالي المبيعات (ج)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dash-card">
+          <div class="dc-head">
+            <h3>قائمة الطلبات</h3>
+            <div class="dc-actions">
+              <select id="orderFilter" class="dash-select">
+                <option value="all">جميع الطلبات</option>
+                <option value="pending">قيد التنفيذ</option>
+                <option value="done">مكتملة</option>
+                <option value="cancelled">ملغية</option>
+              </select>
+              <button class="btn-dash-sm" id="clearOrdersBtn">🗑 مسح الكل</button>
+            </div>
+          </div>
+          <div class="orders-list" id="ordersList">
+            <div class="empty-state">
+              <span>📋</span>
+              <p>لا توجد طلبات بعد</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRODUCTS TAB -->
+      <div class="tab-content" id="tab-products">
+        <div class="dash-card">
+          <div class="dc-head">
+            <h3>إدارة المنتجات</h3>
+            <div class="dc-actions">
+              <select id="catFilter" class="dash-select">
+                <option value="all">جميع الفئات</option>
+                <option value="وجبات">وجبات</option>
+                <option value="أطباق">أطباق</option>
+                <option value="كومبو">كومبو</option>
+                <option value="إضافات">إضافات</option>
+              </select>
+            </div>
+          </div>
+          <div class="products-table-wrap">
+            <table class="products-table" id="productsTable">
+              <thead>
+                <tr>
+                  <th>المنتج</th>
+                  <th>الفئة</th>
+                  <th>السعر</th>
+                  <th>الوصف</th>
+                  <th>إجراءات</th>
+                </tr>
+              </thead>
+              <tbody id="productsTbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- ADD PRODUCT TAB -->
+      <div class="tab-content" id="tab-add-product">
+        <div class="dash-card">
+          <div class="dc-head"><h3 id="addEditTitle">➕ إضافة منتج جديد</h3></div>
+          <form id="productForm" class="product-form" novalidate>
+            <input type="hidden" id="editProductId" />
+            <div class="pf-grid">
+              <div class="pfg">
+                <label>اسم المنتج <span class="req">*</span></label>
+                <input type="text" id="pfName" placeholder="مثال: ربع فرخة بروست" required />
+              </div>
+              <div class="pfg">
+                <label>الفئة <span class="req">*</span></label>
+                <select id="pfCat" required>
+                  <option value="">اختر الفئة</option>
+                  <option value="وجبات">وجبات</option>
+                  <option value="أطباق">أطباق</option>
+                  <option value="كومبو">كومبو</option>
+                  <option value="إضافات">إضافات</option>
+                </select>
+              </div>
+              <div class="pfg">
+                <label>السعر (جنيه) <span class="req">*</span></label>
+                <input type="number" id="pfPrice" placeholder="مثال: 140" min="1" required />
+              </div>
+              <div class="pfg pfg-full">
+                <label>الوصف</label>
+                <textarea id="pfDesc" rows="3" placeholder="مثال: ورك فرخة بروست + بطاطس + خبز..."></textarea>
+              </div>
+              <div class="pfg pfg-full">
+                <label>رابط الصورة</label>
+                <input type="url" id="pfImage" placeholder="https://..." />
+              </div>
+            </div>
+            <div class="pf-actions">
+              <button type="submit" class="btn-dash-primary" id="pfSubmitBtn">✅ إضافة المنتج</button>
+              <button type="button" class="btn-dash-outline" id="pfCancelBtn" style="display:none">إلغاء التعديل</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- SETTINGS TAB -->
+      <div class="tab-content" id="tab-settings">
+        <div class="settings-grid">
+          <div class="dash-card">
+            <div class="dc-head"><h3>⚙️ إعدادات عامة</h3></div>
+            <form id="settingsForm" class="settings-form">
+              <div class="pfg">
+                <label>رسوم التوصيل (جنيه)</label>
+                <input type="number" id="sDeliveryFee" value="20" min="0" />
+              </div>
+              <div class="pfg">
+                <label>اسم المطعم</label>
+                <input type="text" id="sRestName" value="البركة Fried Chicken" />
+              </div>
+              <div class="pfg">
+                <label>رقم التليفون</label>
+                <input type="text" id="sPhone" value="16099" />
+              </div>
+              <div class="pfg">
+                <label>كلمة مرور جديدة</label>
+                <input type="password" id="sNewPass" placeholder="اتركها فارغة للإبقاء على الحالية" />
+              </div>
+              <button type="submit" class="btn-dash-primary">💾 حفظ الإعدادات</button>
+            </form>
+          </div>
+          <div class="dash-card">
+            <div class="dc-head"><h3>📊 إحصائيات سريعة</h3></div>
+            <div class="quick-stats" id="quickStats"></div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- EDIT PRODUCT MODAL -->
+  <div class="modal-bg" id="editModalBg">
+    <div class="modal-box">
+      <button class="modal-x" id="editModalClose">✕</button>
+      <h3 style="margin-bottom:20px;font-weight:800">✏️ تعديل المنتج</h3>
+      <form id="editForm" class="product-form" novalidate>
+        <input type="hidden" id="eId" />
+        <div class="pf-grid">
+          <div class="pfg">
+            <label>اسم المنتج</label>
+            <input type="text" id="eName" required />
+          </div>
+          <div class="pfg">
+            <label>الفئة</label>
+            <select id="eCat">
+              <option value="وجبات">وجبات</option>
+              <option value="أطباق">أطباق</option>
+              <option value="كومبو">كومبو</option>
+              <option value="إضافات">إضافات</option>
+            </select>
+          </div>
+          <div class="pfg">
+            <label>السعر</label>
+            <input type="number" id="ePrice" min="1" required />
+          </div>
+          <div class="pfg pfg-full">
+            <label>الوصف</label>
+            <textarea id="eDesc" rows="3"></textarea>
+          </div>
+          <div class="pfg pfg-full">
+            <label>رابط الصورة</label>
+            <input type="url" id="eImage" />
+          </div>
+        </div>
+        <button type="submit" class="btn-dash-primary">💾 حفظ التعديلات</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ORDER DETAIL MODAL -->
+  <div class="modal-bg" id="orderModalBg">
+    <div class="modal-box">
+      <button class="modal-x" id="orderModalClose">✕</button>
+      <div id="orderDetail"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="dash-toast" id="dashToast"></div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

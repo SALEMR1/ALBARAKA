@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="البركة فرايد تشيكن - أطعم فرايد تشيكن في المدينة. اطلب الآن على 16099" />
+  <meta name="keywords" content="البركة, فرايد تشيكن, بروست, توصيل, مطعم دجاج, 16099" />
+  <meta property="og:title" content="البركة Fried Chicken" />
+  <meta property="og:description" content="أطعم فرايد تشيكن في المدينة - اطلب الآن 16099" />
+  <title>البركة Fried Chicken - أطعم فرايد تشيكن</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <div class="logo-badge">
+          <span class="logo-ar">البركة</span>
+          <span class="logo-en">Fried Chicken</span>
+        </div>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#menu">المنيو</a></li>
+        <li><a href="#bowls">الأطباق</a></li>
+        <li><a href="#combo">الكومبو</a></li>
+        <li><a href="#extras">الإضافات</a></li>
+        <li><a href="#delivery">التوصيل</a></li>
+
+      </ul>
+      <div class="nav-right">
+        <a href="tel:16099" class="nav-phone-btn">📞 16099</a>
+        <button class="cart-toggle-btn" id="cartToggle" aria-label="السلة">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="القائمة">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg-layer"></div>
+    <div class="hero-particles">
+      <span class="fp fp1">🍗</span><span class="fp fp2">🍟</span>
+      <span class="fp fp3">⭐</span><span class="fp fp4">🍗</span>
+      <span class="fp fp5">🌶️</span><span class="fp fp6">🍟</span><span class="fp fp7">⭐</span>
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow anim-up">🏆 الأفضل في المدينة</div>
+      <h1 class="hero-h1 anim-up d1">أطعم فرايد تشيكن<br /><span class="h1-gold">في المدينة</span></h1>
+      <p class="hero-p anim-up d2">بروست مقرمش ووصفات سرية لا تُقاوم — جودة عالية وتوصيل سريع</p>
+      <div class="hero-btns anim-up d3">
+        <a href="#menu" class="btn-hero-primary">🛒 اطلب الآن</a>
+        <a href="#menu" class="btn-hero-outline">📋 تصفح المنيو</a>
+      </div>
+      <a href="tel:16099" class="hero-call anim-up d4">
+        <span class="pulse-ring"></span>
+        <span>📞 اتصل بنا: 16099</span>
+      </a>
+    </div>
+    <div class="hero-scroll"><div class="scroll-dot"></div></div>
+  </section>
+
+  <!-- FEATURES BAR -->
+  <div class="features-bar">
+    <div class="wrap">
+      <div class="feat-item"><span>⚡</span> توصيل سريع</div>
+      <div class="feat-item"><span>👨‍🍳</span> طازج يومياً</div>
+      <div class="feat-item"><span>📦</span> تغليف احترافي</div>
+      <div class="feat-item"><span>🌟</span> جودة مضمونة</div>
+      <div class="feat-item"><span>💰</span> أسعار منافسة</div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       منيو الوجبات
+  ══════════════════════════════════════ -->
+  <section class="sec" id="menu">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-tag">🍗 الوجبات الرئيسية</div>
+        <h2 class="sec-title">منيو الوجبات</h2>
+        <p class="sec-sub">اختر وجبتك المفضلة من تشكيلتنا الرائعة</p>
+      </div>
+      <div class="cards-grid" id="menuGrid">
+
+        <!-- ربع فرخة بروستد -->
+        <article class="pcard reveal" data-id="broasted-quarter" data-name="ربع فرخة بروستد" data-price="140">
+          <div class="pcard-badge">الأكثر مبيعاً 🔥</div>
+          <div class="pcard-img">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?q=80&w=800&auto=format&fit=crop" alt="ربع فرخة بروستد" loading="lazy" />
+          </div>
+          <div class="pcard-body">
+            <h3>ربع فرخة بروستد</h3>
+            <p class="pcard-desc">ورك فرخة بروستد + بطاطس + 1 خبز + ثومية صغيرة + كاتشب</p>
+            <div class="pcard-foot">
+              <span class="pcard-price">140 <small>جنيه</small></span>
+              <div class="qty-wrap">
+                <button class="qty-m">−</button>
+                <span class="qty-n">1</span>
+                <button class="qty-p">+</button>
+              </div>
+            </div>
+            <button class="add-btn">أضف للسلة <span>+</span></button>
+          </div>
+        </article>
+
+        <!-- وجبة ستربس (3 قطع) -->
+        <article class="pcard reveal" data-id="strips-3" data-name="وجبة ستربس (3 قطع)" data-price="155">
+          <div class="pcard-img">
+            <img src="https://images.unsplash.com/photo-1562967914-608f82629710?q=80&w=800&auto=format&fit=crop" alt="وجبة ستربس (3 قطع)" loading="lazy" />
+          </div>
+          <div class="pcard-body">
+            <h3>وجبة ستربس (3 قطع)</h3>
+            <p class="pcard-desc">3 قطع ستربس + بطاطس + خبز + ثومية + كاتشب</p>
+            <div class="pcard-foot">
+              <span class="pcard-price">155 <small>جنيه</small></span>
+              <div class="qty-wrap">
+                <button class="qty-m">−</button>
+                <span class="qty-n">1</span>
+                <button class="qty-p">+</button>
+              </div>
+            </div>
+            <button class="add-btn">أضف للسلة <span>+</span></button>
+          </div>
+        </article>
+
+        <!-- وجبة ستربس (5 قطع) -->
+        <article class="pcard reveal" data-id="strips-5" data-name="وجبة ستربس (5 قطع)" data-price="215">
+          <div class="pcard-badge">قيمة ممتازة ⭐</div>
+          <div class="pcard-img">
+            <img src="https://images.unsplash.com/photo-1562967914-608f82629710?q=80&w=800&auto=format&fit=crop" alt="وجبة ستربس (5 قطع)" loading="lazy" />
+          </div>
+          <div class="pcard-body">
+            <h3>وجبة ستربس (5 قطع)</h3>
+            <p class="pcard-desc">5 قطع ستربس + بطاطس + خبز + ثومية + كاتشب</p>
+            <div class="pcard-foot">
+              <span class="pcard-price">215 <small>جنيه</small></span>
+              <div class="qty-wrap">
+                <button class="qty-m">−</button>
+                <span class="qty-n">1</span>
+                <button class="qty-p">+</button>
+              </div>
+            </div>
+            <button class="add-btn">أضف للسلة <span>+</span></button>
+          </div>
+        </article>
+
+        <!-- وجبة البركة -->
+        <article class="pcard pcard-featured reveal" data-id="el-baraka-meal" data-name="وجبة البركة" data-price="240">
+          <div class="pcard-badge">وجبة البركة ⭐</div>
+          <div class="pcard-img">
+            <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?q=80&w=800&auto=format&fit=crop" alt="وجبة البركة" loading="lazy" />
+          </div>
+          <div class="pcard-body">
+            <h3>وجبة البركة</h3>
+            <p class="pcard-desc">نصف فرخة بروستد + بطاطس + 1 خبز + ثومية + علبة كول سلو + كاتشب</p>
+            <div class="pcard-foot">
+              <span class="pcard-price">240 <small>جنيه</small></span>
+              <div class="qty-wrap">
+                <button class="qty-m">−</button>
+                <span class="qty-n">1</span>
+                <button class="qty-p">+</button>
+              </div>
+            </div>
+            <button class="add-btn">أضف للسلة <span>+</span></button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       منيو الفتات والبسمتي
+  ══════════════════════════════════════ -->
+  <section class="sec sec-dark" id="bowls">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-tag tag-gold">🥣 الأطباق الشرقية</div>
+        <h2 class="sec-title white">منيو الفتات والبسمتي</h2>
+        <p class="sec-sub white">أطباق مميزة بصوص من اختيارك</p>
+      </div>
+      <div class="cards-grid cards-grid-2">
+
+        <!-- فتة البركة -->
+        <article class="pcard reveal" data-id="fatta-165" data-name="فتة البركة" data-price="165">
+          <div class="pcard-badge">طبق مميز 👑</div>
+          <div class="pcard-img">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=800&auto=format&fit=crop" alt="فتة البركة" loading="lazy" />
+          </div>
+          <div class="pcard-body">
+            <h3>فتة البركة</h3>
+            <p class="pcard-desc">أرز بسمتي + صوص من اختيارك + ستربس + علبة كول سلو</p>
+            <div class="sauce-pick">
+              <p class="sauce-lbl">🍶 اختر الصوص:</p>
+              <div class="sauce-opts">
+                <button class="s-btn active" data-s="باربيكيو + ثومية">باربيكيو + ثومية</button>
+                <button class="s-btn" data-s="رانش">رانش</button>
+                <button class="s-btn" data-s="سويت تشيلي">سويت تشيلي</button>
+                <button class="s-btn" data-s="تشيزي">تشيزي</button>
+              </div>
+            </div>
+            <div class="pcard-foot">
+              <span class="pcard-price">165 <small>جنيه</small></span>
+              <div class="qty-wrap">
+                <button class="qty-m">−</button>
+                <span class="qty-n">1</span>
+                <button class="qty-p">+</button>
+              </div>
+            </div>
+            <button class="add-btn">أضف للسلة <span>+</span></button>
+          </div>
+        </article>
+
+        <!-- بسمتيو -->
+        <article class="pcard reveal" data-id="basmatio-110" data-name="بسمتيو" data-price="110">
+          <div class="pcard-img">
+            <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?q=80&w=800&auto=format&fit=crop" alt="بسمتيو" loading="lazy" />
+          </div>
+          <div class="pcard-body">
+            <h3>بسمتيو</h3>
+            <p class="pcard-desc">أرز بسمتي + صوص من اختيارك + ستربس</p>
+            <div class="sauce-pick">
+              <p class="sauce-lbl">🍶 اختر الصوص:</p>
+              <div class="sauce-opts">
+                <button class="s-btn active" data-s="باربيكيو + ثومية">باربيكيو + ثومية</button>
+                <button class="s-btn" data-s="رانش">رانش</button>
+                <button class="s-btn" data-s="سويت تشيلي">سويت تشيلي</button>
+                <button class="s-btn" data-s="تشيزي">تشيزي</button>
+              </div>
+            </div>
+            <div class="pcard-foot">
+              <span class="pcard-price">110 <small>جنيه</small></span>
+              <div class="qty-wrap">
+                <button class="qty-m">−</button>
+                <span class="qty-n">1</span>
+                <button class="qty-p">+</button>
+              </div>
+            </div>
+            <button class="add-btn">أضف للسلة <span>+</span></button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       الكومبو
+  ══════════════════════════════════════ -->
+  <section class="sec combo-sec" id="combo">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-tag tag-white-outline">🎉 عروض خاصة</div>
+        <h2 class="sec-title white">الكومبو</h2>
+        <p class="sec-sub white">أفضل قيمة بأقل سعر</p>
+      </div>
+      <div class="combo-inner">
+        <article class="pcard pcard-combo reveal" data-id="combo-add" data-name="طلب كومبو" data-price="55">
+          <div class="pcard-badge">🔥 أفضل سعر</div>
+          <div class="pcard-img combo-img-wrap">
+            <img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?q=80&w=800&auto=format&fit=crop" alt="طلب كومبو" loading="lazy" />
+          </div>
+          <div class="pcard-body">
+            <h3>طلب كومبو</h3>
+            <p class="pcard-desc">باكيت بطاطس + مشروب غازي</p>
+            <div class="pcard-foot">
+              <span class="pcard-price combo-price-tag">55 <small>جنيه</small></span>
+              <div class="qty-wrap">
+                <button class="qty-m">−</button>
+                <span class="qty-n">1</span>
+                <button class="qty-p">+</button>
+              </div>
+            </div>
+            <button class="add-btn add-btn-gold">أضف للسلة <span>+</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       الإضافات
+  ══════════════════════════════════════ -->
+  <section class="sec" id="extras">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-tag">➕ تكملة وجبتك</div>
+        <h2 class="sec-title">الإضافات</h2>
+        <p class="sec-sub">أضف المزيد لوجبتك المفضلة</p>
+      </div>
+      <div class="extras-grid">
+
+        <div class="xcard reveal" data-id="strips-piece" data-name="قطعة ستربس" data-price="40">
+          <div class="xcard-ico-img"><img src="https://images.unsplash.com/photo-1562967914-608f82629710?q=80&w=120&auto=format&fit=crop" alt="قطعة ستربس" loading="lazy"/></div>
+          <div class="xcard-info"><h4>قطعة ستربس</h4><span>40 جنيه</span></div>
+          <button class="xcard-btn">+</button>
+        </div>
+
+        <div class="xcard reveal" data-id="basmati-rice" data-name="أرز بسمتي" data-price="30">
+          <div class="xcard-ico-img"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=120&auto=format&fit=crop" alt="أرز بسمتي" loading="lazy"/></div>
+          <div class="xcard-info"><h4>أرز بسمتي</h4><span>30 جنيه</span></div>
+          <button class="xcard-btn">+</button>
+        </div>
+
+        <div class="xcard reveal" data-id="fries-packet" data-name="باكيت بطاطس" data-price="40">
+          <div class="xcard-ico-img"><img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?q=80&w=120&auto=format&fit=crop" alt="باكيت بطاطس" loading="lazy"/></div>
+          <div class="xcard-info"><h4>باكيت بطاطس</h4><span>40 جنيه</span></div>
+          <button class="xcard-btn">+</button>
+        </div>
+
+        <div class="xcard reveal" data-id="large-tomia" data-name="ثومية كبير" data-price="40">
+          <div class="xcard-ico-img"><img src="https://images.unsplash.com/photo-1603073163308-9654c3fb70b5?q=80&w=120&auto=format&fit=crop" alt="ثومية كبير" loading="lazy"/></div>
+          <div class="xcard-info"><h4>ثومية كبير</h4><span>40 جنيه</span></div>
+          <button class="xcard-btn">+</button>
+        </div>
+
+        <div class="xcard reveal" data-id="coleslaw" data-name="كول سلو" data-price="20">
+          <div class="xcard-ico-img"><img src="https://images.unsplash.com/photo-1622205313162-be1d5712a43f?q=80&w=120&auto=format&fit=crop" alt="كول سلو" loading="lazy"/></div>
+          <div class="xcard-info"><h4>كول سلو</h4><span>20 جنيه</span></div>
+          <button class="xcard-btn">+</button>
+        </div>
+
+        <div class="xcard reveal" data-id="bun-bread" data-name="1 عيش كيزر" data-price="5">
+          <div class="xcard-ico-img"><img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?q=80&w=120&auto=format&fit=crop" alt="1 عيش كيزر" loading="lazy"/></div>
+          <div class="xcard-info"><h4>1 عيش كيزر</h4><span>5 جنيه</span></div>
+          <button class="xcard-btn">+</button>
+        </div>
+
+        <div class="xcard reveal" data-id="barbecue-sauce" data-name="صوص باربيكيو" data-price="30">
+          <div class="xcard-ico">🫙</div>
+          <div class="xcard-info"><h4>صوص باربيكيو</h4><span>30 جنيه</span></div>
+          <button class="xcard-btn">+</button>
+        </div>
+
+        <div class="xcard reveal" data-id="cheesy-fries" data-name="تشيزي فرايز" data-price="40">
+          <div class="xcard-ico-img"><img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?q=80&w=120&auto=format&fit=crop" alt="تشيزي فرايز" loading="lazy"/></div>
+          <div class="xcard-info"><h4>تشيزي فرايز</h4><span>40 جنيه</span></div>
+          <button class="xcard-btn">+</button>
+        </div>
+
+        <div class="xcard reveal" data-id="ranch-sauce" data-name="صوص رانش" data-price="30">
+          <div class="xcard-ico">🫙</div>
+          <div class="xcard-info"><h4>صوص رانش</h4><span>30 جنيه</span></div>
+          <button class="xcard-btn">+</button>
+        </div>
+
+        <div class="xcard reveal" data-id="sweet-chili" data-name="صوص سويت تشيلي" data-price="30">
+          <div class="xcard-ico">🌶️</div>
+          <div class="xcard-info"><h4>صوص سويت تشيلي</h4><span>30 جنيه</span></div>
+          <button class="xcard-btn">+</button>
+        </div>
+
+        <div class="xcard reveal" data-id="cheddar-sauce" data-name="صوص شيدر" data-price="60">
+          <div class="xcard-ico">🧀</div>
+          <div class="xcard-info"><h4>صوص شيدر</h4><span>60 جنيه</span></div>
+          <button class="xcard-btn">+</button>
+        </div>
+
+        <div class="xcard reveal" data-id="water" data-name="مياه" data-price="10">
+          <div class="xcard-ico">💧</div>
+          <div class="xcard-info"><h4>مياه</h4><span>10 جنيه</span></div>
+          <button class="xcard-btn">+</button>
+        </div>
+
+        <div class="xcard reveal" data-id="soft-drink" data-name="مشروب غازي" data-price="25">
+          <div class="xcard-ico-img"><img src="https://images.unsplash.com/photo-1527960471264-932f39eb5846?q=80&w=120&auto=format&fit=crop" alt="مشروب غازي" loading="lazy"/></div>
+          <div class="xcard-info"><h4>مشروب غازي</h4><span>25 جنيه</span></div>
+          <button class="xcard-btn">+</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       قسم التوصيل
+  ══════════════════════════════════════ -->
+  <section class="delivery-sec" id="delivery">
+    <div class="wrap">
+      <div class="delivery-grid">
+        <div class="delivery-visual">
+          <div class="dbox-wrap">
+            <div class="dbox"><span class="dbox-logo">البركة</span></div>
+            <div class="dring dr1"></div><div class="dring dr2"></div><div class="dring dr3"></div>
+          </div>
+        </div>
+        <div class="delivery-text">
+          <div class="sec-tag tag-red">🛵 توصيل سريع</div>
+          <h2 class="delivery-h">نوصل طلبك<br /><span>بسرعة وأمان</span></h2>
+          <p class="delivery-sub">من مطبخنا لباب بيتك — ساخن وطازج دايماً</p>
+          <div class="delivery-feats">
+            <div class="dfeat"><span class="dfeat-ico">⚡</span><div><strong>توصيل سريع</strong><p>نصلك في أقل وقت ممكن</p></div></div>
+            <div class="dfeat"><span class="dfeat-ico">📦</span><div><strong>تغليف احترافي</strong><p>طلبك محفوظ وآمن تماماً</p></div></div>
+            <div class="dfeat"><span class="dfeat-ico">🌟</span><div><strong>خدمة عملاء ممتازة</strong><p>نحن دايماً هنا لمساعدتك</p></div></div>
+            <div class="dfeat"><span class="dfeat-ico">📍</span><div><strong>متابعة الطلب لحظة بلحظة</strong><p>اعرف وين طلبك في أي وقت</p></div></div>
+          </div>
+          <a href="tel:16099" class="btn-del">📞 اطلب الآن: 16099</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       الفروع
+  ══════════════════════════════════════ -->
+  <section class="branches-sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-tag">📍 أماكننا</div>
+        <h2 class="sec-title">فروعنا</h2>
+        <p class="sec-sub">نخدمك في أكثر من 11 فرع</p>
+      </div>
+      <div class="branches-cols">
+        <div class="bcol">
+          <h3 class="bcol-title">🏙️ فروع الإسكندرية</h3>
+          <ul class="blist">
+            <li><span>📍</span><span>فرع ش الأذاعة — 30 ش الأذاعة، جليم</span></li>
+            <li><span>📍</span><span>فرع ميامي — أخر الكباشي العيسوي مع الأسكندر إبراهيم</span></li>
+            <li><span>📍</span><span>فرع المندرة — طريق الجيش امتداد مسجد عبد الحليم محمود</span></li>
+            <li><span>📍</span><span>فرع كامب شيزار — بجوار كافيتريا والي</span></li>
+            <li><span>📍</span><span>فرع سموحة 1 — ش مسجد حاتم خلف المديرية</span></li>
+            <li><span>📍</span><span>فرع سموحة 2 — السوق التجاري ش مسجد حاتم</span></li>
+            <li><span>📍</span><span>فرع بحري — 19 طريق 26 يوليو بجوار حيلاتي الصعيدي</span></li>
+            <li><span>📍</span><span>فرع سيدي بشر — ش العصبوي أمام شركة الكهرباء</span></li>
+            <li><span>📍</span><span>فرع المحروسة — بجانب نفق المحروسة وفندق المحروسة</span></li>
+          </ul>
+        </div>
+        <div class="bcol">
+          <h3 class="bcol-title">🏙️ فروع القاهرة</h3>
+          <ul class="blist">
+            <li><span>📍</span><span>فرع المهندسين — 45 ش البطل أحمد عبدالعزيز من ش جامعة الدول العربية</span></li>
+            <li><span>📍</span><span>فرع المقطم — ش 9 امتداد ميدان النافورة، بجوار اتصالات، أمام مونجيبي</span></li>
+          </ul>
+          <div class="branch-hours">
+            <h4>⏰ مواعيد العمل</h4>
+            <p>من 10 صباحاً حتى 4 صباحاً</p>
+            <a href="tel:16099" class="branch-call">📞 16099</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="wrap">
+        <div class="footer-cols">
+          <div class="fcol">
+            <div class="footer-logo-badge">
+              <span class="flogo-ar">البركة</span>
+              <span class="flogo-en">Fried Chicken</span>
+            </div>
+            <p class="footer-tagline">أطعم فرايد تشيكن في المدينة</p>
+            <p class="footer-copy-mobile">© البركة Fried Chicken — جميع الحقوق محفوظة 2025</p>
+          </div>
+          <div class="fcol">
+            <h4>روابط سريعة</h4>
+            <ul class="footer-links">
+              <li><a href="#home">الرئيسية</a></li>
+              <li><a href="#menu">المنيو</a></li>
+              <li><a href="#delivery">التوصيل</a></li>
+              <li><a href="#extras">الإضافات</a></li>
+
+            </ul>
+          </div>
+          <div class="fcol">
+            <h4>تواصل معنا</h4>
+            <a href="tel:16099" class="f-phone">📞 16099</a>
+            <a href="https://wa.me/201000000000" class="f-wa" target="_blank" rel="noopener">💬 واتساب</a>
+            <p class="footer-hours">⏰ من 10ص حتى 4ص</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <div class="wrap">
+        <p>© البركة Fried Chicken — جميع الحقوق محفوظة 2025</p>
+        <p style="margin-top:6px;font-size:0.82rem;opacity:0.7;">تم التطوير بواسطة سالم رزق</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING BUTTONS -->
+  <a href="tel:16099" class="fab-call" aria-label="اتصل الآن 16099">
+    <span class="fab-icon">📞</span>
+    <span class="fab-txt">اتصل الآن 16099</span>
+  </a>
+  <a href="https://wa.me/201000000000" class="fab-wa" target="_blank" rel="noopener" aria-label="واتساب">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar" role="dialog" aria-label="سلة الطلبات">
+    <div class="cs-head">
+      <h3>🛒 سلة الطلبات</h3>
+      <button class="cs-close" id="cartClose" aria-label="إغلاق السلة">✕</button>
+    </div>
+    <div class="cs-items" id="csItems">
+      <div class="cs-empty" id="csEmpty">
+        <div class="cs-empty-ico">🛒</div>
+        <p>سلتك فارغة</p>
+        <small>أضف وجبتك المفضلة الآن</small>
+      </div>
+    </div>
+    <div class="cs-foot" id="csFoot">
+      <div class="cs-summary">
+        <div class="cs-row"><span>المجموع الفرعي</span><span id="csSubtotal">0 جنيه</span></div>
+        <div class="cs-row"><span>رسوم التوصيل</span><span id="csDelivery">20 جنيه</span></div>
+        <div class="cs-row cs-total"><span>الإجمالي</span><span id="csTotal">0 جنيه</span></div>
+      </div>
+      <button class="btn-checkout" id="checkoutBtn">✅ تأكيد الطلب</button>
+    </div>
+  </aside>
+
+  <!-- CHECKOUT MODAL -->
+  <div class="modal-bg" id="modalBg">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-x" id="modalClose" aria-label="إغلاق">✕</button>
+      <div class="modal-head">
+        <div class="modal-badge">البركة 🍗</div>
+        <h3 id="modalTitle">تأكيد الطلب</h3>
+        <p>أدخل بياناتك لإتمام الطلب</p>
+      </div>
+      <form id="orderForm" class="order-form" novalidate>
+        <div class="fg"><label for="fName">👤 الاسم</label><input type="text" id="fName" placeholder="اكتب اسمك الكريم" required autocomplete="name" /></div>
+        <div class="fg"><label for="fPhone">📞 رقم الهاتف</label><input type="tel" id="fPhone" placeholder="01XXXXXXXXX" required autocomplete="tel" /></div>
+        <div class="fg"><label for="fAddress">📍 العنوان</label><textarea id="fAddress" rows="3" placeholder="اكتب عنوانك التفصيلي" required autocomplete="street-address"></textarea></div>
+        <div class="fg"><label for="fNotes">📝 ملاحظات (اختياري)</label><textarea id="fNotes" rows="2" placeholder="أي ملاحظات خاصة بطلبك"></textarea></div>
+        <div class="order-mini-summary" id="orderMiniSummary"></div>
+        <button type="submit" class="btn-confirm">✅ تأكيد الطلب</button>
+      </form>
+      <div class="order-done" id="orderDone">
+        <div class="done-circle">✅</div>
+        <h3>تم استلام طلبك!</h3>
+        <p>وسيتم التواصل معك قريباً على رقمك</p>
+        <div class="done-num">📞 16099</div>
+        <button class="btn-done" id="doneClose">رائع، شكراً! 🎉</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="alert" aria-live="polite">
+    <span id="toastMsg">تم إضافة المنتج للسلة ✅</span>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
